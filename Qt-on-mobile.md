@@ -16,7 +16,7 @@
 
 ## TODO
 - needs a new design (responsive that adapts to desktop/tablet/phone)
-- tweak virtual keyboard ImhHints
+- tweak input fields' ImHints (for virtual keyboard; https://doc.qt.io/qt-6/qml-qtquick-textinput.html#inputMethodHints-prop)
 - provide a customized config set (light protocol, community creation, fullscreen vs. windowed, etc)
 - clarify/figure out the common build system
 
