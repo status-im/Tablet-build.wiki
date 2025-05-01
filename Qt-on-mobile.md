@@ -13,5 +13,5 @@
 - dApps (missing webengine on mobile) -> code changes needed to port to (native) webview 
 - biometrics ??? (check) -> could be a common module, needs native code
 
-## Future improvements
+## TODO
 - needs a new design (responsive that adapts to desktop/tablet/phone)
